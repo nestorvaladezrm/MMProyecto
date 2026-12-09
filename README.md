@@ -4,6 +4,19 @@
 
 ---
 
+## Tabla de contenido
+
+- [1. Descripción del sistema biológico y variables de estado](#1-descripción-del-sistema-biológico-y-variables-de-estado)
+- [2. Formulación matemática del modelo](#2-formulación-matemática-del-modelo)
+- [3. Interpretación matemática y biológica de las ecuaciones](#3-interpretación-matemática-y-biológica-de-las-ecuaciones)
+- [4. Identificación, denominación e interpretación de parámetros](#4-identificación-denominación-e-interpretación-de-parámetros)
+- [5. Análisis de consistencia matemática y plausibilidad biológica](#5-análisis-de-consistencia-matemática-y-plausibilidad-biológica)
+- [6. Relación cualitativa entre el modelo y los datos](#6-relación-cualitativa-entre-el-modelo-y-los-datos)
+- [7. Limitaciones y conclusiones](#7-limitaciones-y-conclusiones)
+- [8. Referencias bibliográficas](#8-referencias-bibliográficas)
+
+---
+
 ## 1. Descripción del sistema biológico y variables de estado
 
 El sistema corresponde a un cultivo o proceso fermentativo con una **cepa de bacterias ácido lácticas (BAL)**, microorganismos Gram-positivos, microaerófilos o anaerobios facultativos que metabolizan carbohidratos (como glucosa o lactosa) principalmente mediante fermentación homoláctica o heteroláctica, produciendo **ácido láctico** como metabolito principal. En un sistema cerrado tipo lote (*batch*), el crecimiento microbiano depende de la disponibilidad de sustrato y se ve condicionado por la acumulación de ácidos orgánicos y el descenso del pH del medio.
