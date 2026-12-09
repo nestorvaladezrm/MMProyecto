@@ -1,7 +1,13 @@
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=nestorvaladezrm/MMProyecto&file=https://matlab.mathworks.com/open/matlabdrive/v1?file=%2FProyecto%2FValadezM26210087.mlx&namespace=MATLAB_DRIVE)
 # Análisis e Interpretación de un Modelo Matemático Obtenido mediante Regresión Simbólica
 
-**Programa:** Maestría en Ciencias de la Ingeniería — Modelado Matemático
+**Docente:** Dr. Paul Antonio Valle Trujillo  
+**Departamento:** Ingeniería Eléctrica y Electrónica  
+**Institución:** Tecnológico Nacional de México / Instituto Tecnológico de Tijuana  
+**Asignatura:** Modelado Matemático  
+**Programa:** Maestría en Ciencias de la Ingeniería
+
+**Alumno:** Valadez Madera Néstor Román. M26210087. m26210087@tectijuana.edu.mx
 
 ---
 
