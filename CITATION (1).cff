@@ -1,0 +1,18 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Proyecto Final Modelado Matemático
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - affiliation: TecNM/ IT Tijuana
+    given-names: Nestor R.
+    family-names: 'Valadez '
+    email: m26210087@tectijuana.edu.mx
+repository-code: 'https://github.com/nestorvaladezrm/MMProyecto'
+license: BSD-2-Clause
+version: '1'
+date-released: '2026-12-09'
